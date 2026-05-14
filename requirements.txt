@@ -1,0 +1,17 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0
+python-dotenv>=1.0.0
+
+anthropic>=0.92.0
+sentence-transformers>=3.0.0
+einops>=0.7.0
+
+qdrant-client>=1.12.0
+bm25s>=0.2.0
+
+tree-sitter>=0.23.0
+tree-sitter-language-pack>=0.4.0
+
+GitPython>=3.1.40
+httpx>=0.27.0

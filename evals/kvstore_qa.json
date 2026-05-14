@@ -1,0 +1,41 @@
+{
+  "repo": "PS1814/kvstore",
+  "repo_url": "https://github.com/PS1814/kvstore",
+  "questions": [
+    {
+      "id": "wal-replay",
+      "question": "How does the WAL get replayed on startup?",
+      "expected_files": ["src/main.cpp", "src/persistence/wal.cpp"],
+      "expected_keywords": ["replay", "WAL", "snapshot"],
+      "must_not_say": ["I don't know", "no information"]
+    },
+    {
+      "id": "lru-eviction",
+      "question": "How does LRU eviction work and what is its time complexity?",
+      "expected_files": ["src/store/lru.cpp", "src/store/lru.h"],
+      "expected_keywords": ["LRU", "O(1)", "list"],
+      "must_not_say": []
+    },
+    {
+      "id": "ttl-purge",
+      "question": "How are expired keys purged in the background?",
+      "expected_files": ["src/store/store.cpp", "src/main.cpp"],
+      "expected_keywords": ["purge_expired", "TTL", "100"],
+      "must_not_say": []
+    },
+    {
+      "id": "sharding",
+      "question": "Why does the store use 256 shards and what does each shard hold?",
+      "expected_files": ["src/store/store.h", "src/store/store.cpp"],
+      "expected_keywords": ["shard", "shared_mutex", "256"],
+      "must_not_say": []
+    },
+    {
+      "id": "resp-parse",
+      "question": "How is the RESP protocol parsed?",
+      "expected_files": ["src/server/resp.cpp", "src/server/resp.h"],
+      "expected_keywords": ["RESP", "parse"],
+      "must_not_say": []
+    }
+  ]
+}
